@@ -5,7 +5,7 @@
 ## 插件
 * DocBlockr
 * Emmet
-* Side Bar
+* SideBar
 * ConvertToUTF8
 * HTML/CSS/JS Prettify
 * SFTP
