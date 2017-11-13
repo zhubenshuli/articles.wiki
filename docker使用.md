@@ -1,1 +1,2 @@
-## docker使用
+## DockerFile
+命令: docker build .
